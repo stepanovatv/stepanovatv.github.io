@@ -462,6 +462,11 @@
     },
     "2026-12-01" : {
       "busy" : [
+        "10:00",
+        "10:30",
+        "11:00",
+        "11:30",
+        "12:00",
         "12:30",
         "13:00",
         "13:30",
@@ -543,6 +548,6 @@
   ],
   "slotDurationMinutes" : 30,
   "sourceTimeZone" : "Asia/Yekaterinburg",
-  "updatedAt" : "2026-11-28T17:36:04Z",
+  "updatedAt" : "2026-11-28T17:37:23Z",
   "version" : 2
 }
