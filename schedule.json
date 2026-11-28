@@ -511,6 +511,8 @@
         "15:30",
         "16:00",
         "16:30",
+        "17:00",
+        "17:30",
         "18:00",
         "18:30"
       ]
@@ -541,6 +543,6 @@
   ],
   "slotDurationMinutes" : 30,
   "sourceTimeZone" : "Asia/Yekaterinburg",
-  "updatedAt" : "2026-11-24T13:52:24Z",
+  "updatedAt" : "2026-11-28T17:36:04Z",
   "version" : 2
 }
